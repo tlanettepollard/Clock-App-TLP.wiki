@@ -26,4 +26,14 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/content
 
 04/02/2021-- starting app style again; reviewing 'revealing and hiding sticky footer'; Found information about hiding/revealing sticky footer with transitions. 
 https://stackoverflow.com/questions/4528085/toggle-show-hide-div-with-button
-Learned that 'innerText' can be used to change the writing on a button. I had an error with the jS. After stepping away, I figured out that I had one extra = sign. 
+Learned that 'innerText' can be use to change the writing on a button. I had an error with the jS. After stepping away, I figured out that I had one extra = sign. 
+
+04032021: Got the JS organized. Now working on page design. What is max-content in grid layout? 
+
+04102021: Learned that it matters how you nest the classes/ids in SASS. 
+
+04/18/2021: Why does the arrow disappear after I click the button?
+
+05/01/2021: I have been feeling like an imposter lately. I decided to redo my CSS on my own. when I copy other code and try to understand, I do understand it. However, it didn't fit me. So I went back to basics. I started with the sizing and position of the items on the page. I used flex this time ( I love flex!).
+
+05/02/2021: I was able to get my show/hide footer event listener to work. However, the words aren't changin correctly. 
