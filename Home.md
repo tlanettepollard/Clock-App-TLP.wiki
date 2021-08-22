@@ -38,3 +38,15 @@ Learned that 'innerText' can be used to change the writing on a button. I had an
 
 05/02/2021: I was able to get my show/hide footer event listener to work. However, the words aren't changing correctly. 
 05/07/2021: I added style visibility for quote__container so that when the 'More' button is clicked the quote container disappears and returns when the button Less is clicked. 
+
+05/13/2021: The project assets included an img for an up arrow. I was having a hard time getting the up arrow to start as a down arrow on the button. After reviewing other's project code, I realized that I could use another image (Duh!). I have now replaced the given image with a fontawesome icon. Realized that I needed to use a grid layout for the md and lg breakpoints
+05/15/2021: Finally understood that I forgot the grid-area designations to make the grid work. 
+08/13/2021: Starting my styling again. 
+08/15/2021: I was having a problem getting an element to style a certain way. I realized it was where I placed the style in the CSS. 
+Referred to emestabillo (Emmilie Estabillo) and Roman Jean-Elie (romanjeanelie) for reference. 
+
+08/16/2021: Adding styling to clock sections. 
+
+08/18/2021: Realized it was ok to use a CSS grid generator to help layout my clock app. 
+
+08/21/2021: Learning that less for CSS is sometimes better. I was stuck on positioning. Decided to follow another coder's example. Forgot to add the 62.5% size for html font. That messed up everything initially. I kept thinking everything looked too large. 
